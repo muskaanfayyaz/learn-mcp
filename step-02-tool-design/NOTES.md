@@ -69,10 +69,3 @@ Tested against the live deployed Worker (`https://learn-mcp-step-02.muskaan-fayy
 - **Claude** (`screenshots/claude1.png`, `claude2.png`, `claude3.png`): Created both the Karachi Foods (`note_70353b30-91f7-46af-99b6-6f368c6ca88a`) and Lahore Mart (`note_41e8ddef-9df3-41b3-b852-a71a2d8fd72b`) notes via `create_note`, ran `list_notes` filtered to `pricing`, opened the full Karachi Foods note via `get_note`, and deleted it via `delete_note` while leaving the Lahore Mart note intact.
 - **ChatGPT** (`screenshots/chatgpt.png`): Connected to `learn-mcp-step-02`, verified all four tools (`list_notes`, `get_note`, `create_note`, `delete_note`) live against the same KV namespace (reading the Lahore Mart note created in Claude, creating a temporary test note, and deleting it cleanly).
 
-## Reflection
-
-<!-- Write these three lines in your own words before tagging step-02-done (see docs/take-charge-of-your-own-learning.md): -->
-
-- **What I learned:** TODO (write in your own words)
-- **What was hard, and how I got past it:** TODO (write in your own words)
-- **What I will learn next on my own:** TODO (write in your own words)
