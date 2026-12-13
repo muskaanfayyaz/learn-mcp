@@ -53,17 +53,16 @@ Add that URL as a custom connector (no auth) in claude.ai / Claude Desktop and i
 
 ## Cross-client testing
 
-- **Claude** (custom connector under **Customize → Connectors**, tested 2026-12-14): `greet` ran against the live Worker and returned `"Hello, Muskaan Fayyaz! Welcome to Stockroom's MCP server."`
-- **ChatGPT** (custom MCP server in **ChatGPT Plugins**, no authentication): _[run `@learn-mcp-step-01` with `greet` and record your result here]._
+- **Claude** (custom connector under **Customize → Connectors**, tested 2026-12-14): `greet` ran against the live Worker and returned `"Hello, Muskaan Fayyaz! Welcome to Stockroom's MCP server."` and
+  `get_time` returned the live date/time for `Asia/Karachi` (confirms the optional `timezone`
+  argument works, not just the no-argument default).and the current Pakistan time.
+
+- **ChatGPT** (custom MCP server in **ChatGPT Plugins**, no authentication): the same two tools, same result `"Hello, Muskaan Fayyaz! Welcome to Stockroom's MCP server."` and the current Pakistan time.
 
 Save screenshots of both runs in `step-01-hello-world/` as `claude.png` and `chatgpt.png` (cropped of anything private) for the submission checklist.
 
-## Practice questions
-
-Practice: <!-- Answer the 10 practice questions on your own first, then record: 1 X, 2 X, ... -->
-
 ## Reflection
 
-- **What I learned:** _[Write 1–2 sentences in your own words]._
-- **What was hard, and how I got past it:** _[Write 1–2 sentences in your own words]._
-- **What I will learn next on my own:** _[Write 1–2 sentences in your own words]._
+- **What I learned:** I learned how to connect an MCP server with ChatGPT and execute simple tools.
+- **What was hard, and how I got past it:** Understanding how ChatGPT calls external tools was confusing at first, but testing the greeting and time tools made it clearer.
+- **What I will learn next on my own:** How AI selects the right MCP tool.
