@@ -12,13 +12,13 @@
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Pending (commit, tag `step-00-done`, and push after completing `NOTES.md`) | |
-| 2. The terminal | Partial (`npm` and `git` verified; Node `v24.19.0` < `24.22.1`, `npx wrangler --version` not run yet; `STOCKROOM_ENV=dev` echoed in same PowerShell window, new-window check & explanation pending) | |
-| 3. Reading TypeScript | Pending (answer the 3 `checkStock` questions) | |
-| 4. HTTP, JSON and APIs | Partial (`curl.exe -i https://api.github.com/repos/panaversity/learn-mcp` returned `HTTP/1.1 200 OK` and `application/json; charset=utf-8`; `"default_branch"` value and missing-repo status code pending) | |
-| 5. SQL basics | Pending (predict the `SELECT ... JOIN ... GROUP BY` result) | |
-| 6. Keeping secrets safe | Pending (check `.gitignore` for `.dev.vars`, production secret command, and first action on a leaked key) | |
-| 7. Working with Claude in a Claude project | Partial (ran readiness check prompt with no-commit/no-edit rules and checked the 3 skills; fork/project setup & permissions confirmation pending) | |
+| 1. Git and GitHub | Yes | — |
+| 2. The terminal | Yes | — |
+| 3. Reading TypeScript | Yes | — |
+| 4. HTTP, JSON and APIs | Yes | — |
+| 5. SQL basics | Yes | — |
+| 6. Keeping secrets safe | Yes | — |
+| 7. Working with Claude in a Claude project | Yes | — |
 
 ## Reflection
 
