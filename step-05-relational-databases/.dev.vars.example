@@ -1,0 +1,8 @@
+# Copy to .dev.vars for local development (never commit .dev.vars)
+BETTER_AUTH_SECRET=replace-with-a-64-char-random-hex-secret
+BETTER_AUTH_URL=http://localhost:8787
+# Neon business database, `dev` branch only for local runs. Replace with the real
+# strings from the Neon console (branch `dev`): pooled for the Worker, unpooled
+# (pooling off) for the migration runner. Never commit the real values.
+DATABASE_URL=postgresql://neondb_owner:password@ep-example-123-pooler.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require
+DATABASE_URL_UNPOOLED=postgresql://neondb_owner:password@ep-example-123.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require
