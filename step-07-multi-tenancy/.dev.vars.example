@@ -1,9 +1,11 @@
 # Copy to .dev.vars for local development (never commit .dev.vars)
-BETTER_AUTH_SECRET=3c2451fd20df3496c8b1a4a706d8c7858952584ffd541209d699280e5c639891
+BETTER_AUTH_SECRET=replace-with-a-64-char-random-hex-secret
 BETTER_AUTH_URL=http://localhost:8787
 # Neon business database, `dev` branch only for local runs. Replace with the real
 # strings from the Neon console (branch `dev`): pooled for the Worker, unpooled
 # (pooling off) for the migration runner. Never commit the real values.
-DATABASE_URL=postgresql://neondb_owner:npg_T5whZXqpo3yH@ep-odd-art-bejifubi-pooler.c-9.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require
-DATABASE_URL_UNPOOLED=postgresql://neondb_owner:npg_T5whZXqpo3yH@ep-odd-art-bejifubi.c-9.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require
-MIGRATION_DATABASE_URLS=postgresql://neondb_owner:npg_T5whZXqpo3yH@ep-spring-bar-besirywy.c-9.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require,
+DATABASE_URL=postgresql://neondb_owner:password@ep-example-123-pooler.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require
+DATABASE_URL_UNPOOLED=postgresql://neondb_owner:password@ep-example-123.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require
+MIGRATION_DATABASE_URLS=postgresql://neondb_owner:password@ep-odd-art-bejifubi.c-9.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require,postgresql://neondb_owner:password@ep-square-tooth-bnl67yvu.c-10.us-east-2.aws.neon.tech/neondb?sslmode=require&channel_binding=require
+
+# Copy to .dev.vars for local development (never commit .dev.vars)
