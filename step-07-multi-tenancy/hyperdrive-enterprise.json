@@ -1,0 +1,9 @@
+{
+  "name": "learn-mcp-step-07-enterprise",
+  "origin-scheme": "postgres",
+  "origin-host": "ep-square-tooth-bnl67yvu.c-10.us-east-2.aws.neon.tech",
+  "origin-port": 5432,
+  "origin-database": "neondb",
+  "origin-user": "learn_mcp_step_07_readwrite",
+  "mtls-sslmode": "require"
+}
