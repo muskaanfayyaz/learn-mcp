@@ -1,0 +1,28 @@
+name: retrieval-eval
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  eval-retrieval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Install dependencies
+        working-directory: step-08-semantic-search-pgvector
+        run: npm ci
+
+      - name: Run retrieval eval (test embedder, no network)
+        working-directory: step-08-semantic-search-pgvector
+        env:
+          AP_EMBEDDINGS: test
+          DATABASE_URL_UNPOOLED: ${{ secrets.DATABASE_URL_UNPOOLED }}
+        run: npm run eval:retrieval

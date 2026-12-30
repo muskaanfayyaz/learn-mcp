@@ -1,0 +1,9 @@
+{
+  "name": "learn-mcp-step-09",
+  "origin-scheme": "postgres",
+  "origin-host": "<STEP_08_SHARED_NEON_HOST>",
+  "origin-port": 5432,
+  "origin-database": "neondb",
+  "origin-user": "learn_mcp_step_08_readwrite",
+  "mtls-sslmode": "require"
+}

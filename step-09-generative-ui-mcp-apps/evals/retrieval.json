@@ -1,0 +1,62 @@
+[
+  {
+    "company": "demo-org",
+    "question": "What discount can I give a new customer?",
+    "expected": { "document": "discounts.md", "line": 1 }
+  },
+  {
+    "company": "demo-org",
+    "question": "Can I return an opened item?",
+    "expected": { "document": "returns.md", "line": 2 }
+  },
+  {
+    "company": "demo-org",
+    "question": "When are invoices due?",
+    "expected": { "document": "credit.md", "line": 1 }
+  },
+  {
+    "company": "demo-org",
+    "question": "What happens if an invoice is overdue?",
+    "expected": { "document": "credit.md", "line": 2 }
+  },
+  {
+    "company": "demo-org",
+    "question": "How long can a seasonal promotion run?",
+    "expected": { "document": "discounts.md", "line": 3 }
+  },
+  {
+    "company": "demo-org",
+    "question": "What is the capital of France?",
+    "expected": "abstain"
+  },
+  {
+    "company": "trial-org",
+    "question": "What discount can I give a new customer?",
+    "expected": { "document": "discounts.md", "line": 1 }
+  },
+  {
+    "company": "trial-org",
+    "question": "Can I return an opened item?",
+    "expected": { "document": "returns.md", "line": 2 }
+  },
+  {
+    "company": "trial-org",
+    "question": "When are invoices due?",
+    "expected": { "document": "credit.md", "line": 1 }
+  },
+  {
+    "company": "trial-org",
+    "question": "What happens if an invoice is overdue?",
+    "expected": { "document": "credit.md", "line": 2 }
+  },
+  {
+    "company": "trial-org",
+    "question": "How long can a seasonal promotion run?",
+    "expected": { "document": "discounts.md", "line": 3 }
+  },
+  {
+    "company": "trial-org",
+    "question": "What is the weather in Columbus today?",
+    "expected": "abstain"
+  }
+]
